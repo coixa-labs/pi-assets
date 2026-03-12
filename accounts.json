@@ -1,6 +1,12 @@
 {
   "cex": [
     {
+      "name": "Kraken",
+      "address": "GALYJFJ5SVD45FBWN2GT4IW67SEZ3IBOFSBSPUFCWV427NBNLG3PXEQU",
+      "url": "https://www.kraken.com",
+      "logo": "https://raw.githubusercontent.com/coixa-labs/pi-assets/main/logo/kraken.webp"
+    },
+    {
       "name": "OKX",
       "address": "GALYJFJ5SVD45FBWN2GT4IW67SEZ3IBOFSBSPUFCWV427NBNLG3PXEQU",
       "url": "https://www.okx.com",
