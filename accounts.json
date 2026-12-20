@@ -33,27 +33,99 @@
   ],
   "pi": [
     {
+      "name": "Pi genesis account",
+      "address": "GDL35MYH4XX2KH4T5AILQQC2FN4NIOQF2QNKXKX74R2B2XHWWWQ4SFU4",
+      "role": "First account on Pi Mainnet. Split the 100B π supply into 80B (community) and 20B (Core Team) on 31 Dec 2020",
+      "logo": "https://raw.githubusercontent.com/coixa-labs/pi-assets/main/logo/pi-core-team.png"
+    },
+    {
+      "name": "Pi Core Team allocation",
+      "address": "GAODAYUBCUWKJIMGV6NWZ2BBM6ONSDEQY34ILE6OHJ2BRKUKFD2V55VT",
+      "role": "Received the 20B π Core Team share from the genesis account and split it into about 10,000 wallets of 2M π each",
+      "logo": "https://raw.githubusercontent.com/coixa-labs/pi-assets/main/logo/pi-core-team.png"
+    },
+    {
+      "name": "Pi community allocation",
+      "address": "GCDIVYVE53TKHVP37J7N7YU4ZA52YQE36FWZ3W2TMSZXZJJ6BDXSSQRF",
+      "role": "Received 80B π from the genesis account and split it into mining rewards (65B), Foundation reserve (10B) and liquidity (5B)",
+      "logo": "https://raw.githubusercontent.com/coixa-labs/pi-assets/main/logo/pi-core-team.png"
+    },
+    {
+      "name": "Pi mining rewards pool",
+      "address": "GBQQRIQKS7XLMWTTRM2EPMTRLPUGQJDLEKCGNDIFGTBZG4GL5CHHJI25",
+      "role": "Holds the 65B π Pioneer mining share; funds Mainnet migration and wallet activation",
+      "logo": "https://raw.githubusercontent.com/coixa-labs/pi-assets/main/logo/pi-core-team.png"
+    },
+    {
+      "name": "Pi Foundation reserve",
+      "address": "GDPDSLFVGEPX6FJKGZXSTJCPTSKKAI4KBHBAQCCKQDXISW3S5SJ6MGMS",
+      "role": "Holds the 10B π Foundation reserve",
+      "logo": "https://raw.githubusercontent.com/coixa-labs/pi-assets/main/logo/pi-core-team.png"
+    },
+    {
+      "name": "Pi liquidity reserve",
+      "address": "GB7HLN74IIY6PENSHHBBJJXWV6IZQDELTBZNXXORDGTL75O4KC5CUXEV",
+      "role": "Holds the 5B π liquidity share",
+      "logo": "https://raw.githubusercontent.com/coixa-labs/pi-assets/main/logo/pi-core-team.png"
+    },
+    {
+      "name": "Pi Foundation reserve wallet 1",
+      "address": "GC3NC3THVCYEI3VH3MET2MQJV5TVD2QXY2RAXXK5QP7FJGPW5PVOSRFM",
+      "role": "Received 100M π from the Foundation reserve on 22 Aug 2025",
+      "logo": "https://raw.githubusercontent.com/coixa-labs/pi-assets/main/logo/pi-core-team.png"
+    },
+    {
+      "name": "Pi Foundation reserve wallet 2",
+      "address": "GAZETIJZXOWFIMLMBU67OOIGTT7TUA4C4BGRPOY656CPPNRU5CNZIZSA",
+      "role": "Received 100M π from the Foundation reserve on 22 Aug 2025",
+      "logo": "https://raw.githubusercontent.com/coixa-labs/pi-assets/main/logo/pi-core-team.png"
+    },
+    {
+      "name": "Pi Foundation reserve wallet 3",
+      "address": "GDOR4FSPFPKX2ZLUXL4MLHPWB5ER3BYTSLNXAREKK6X5ZZ3LSPOCMNOA",
+      "role": "Received 100M π from the Foundation reserve on 22 Aug 2025",
+      "logo": "https://raw.githubusercontent.com/coixa-labs/pi-assets/main/logo/pi-core-team.png"
+    },
+    {
+      "name": "Pi Foundation reserve wallet 4",
+      "address": "GAUZQGJRK5HAXSSNCTSZVYJC2MHCVRRVWEUJ3JZXKF47KR43WOKZFG43",
+      "role": "Received 100M π from the Foundation reserve on 22 Aug 2025",
+      "logo": "https://raw.githubusercontent.com/coixa-labs/pi-assets/main/logo/pi-core-team.png"
+    },
+    {
+      "name": "Pi Foundation reserve wallet 5",
+      "address": "GCLHUF4UXMTRW6WMMLILYXV7BF2U7COLT4VFRWAK5XZVV56DNZXXJHIQ",
+      "role": "Received 100M π from the Foundation reserve on 22 Aug 2025",
+      "logo": "https://raw.githubusercontent.com/coixa-labs/pi-assets/main/logo/pi-core-team.png"
+    },
+    {
+      "name": "Pi liquidity reserve wallet",
+      "address": "GBMZ7TIQWX56FI2URWSJEAIUWIRZ24AA3DWMJ42SC62CZ4FVQLU4VZD2",
+      "role": "Received 1B π from the liquidity reserve on 30 Dec 2024",
+      "logo": "https://raw.githubusercontent.com/coixa-labs/pi-assets/main/logo/pi-core-team.png"
+    },
+    {
+      "name": "Pi Mainnet migration",
+      "address": "GABT7EMPGNCQSZM22DIYC4FNKHUVJTXITUF6Y5HNIWPU4GA7BHT4GC5G",
+      "role": "Sends migrated mining balances to Pioneers, including lockups as claimable balances",
+      "logo": "https://raw.githubusercontent.com/coixa-labs/pi-assets/main/logo/pi-core-team.png"
+    },
+    {
+      "name": "Pi migration funding",
+      "address": "GALKEOXXIJKX76OMG5XNAIZA4F4Q5VRQBYW4LDU57SWORA7X47NSW4NM",
+      "role": "Received 5.4B π from the mining rewards pool and tops up the Mainnet migration account",
+      "logo": "https://raw.githubusercontent.com/coixa-labs/pi-assets/main/logo/pi-core-team.png"
+    },
+    {
+      "name": "Pi migration reclaim",
+      "address": "GC5RNDCRO6DDM7NZDEMW3RIN5K6AHN6GMWSZ5SAH2TRJLVGQMB2I3BNJ",
+      "role": "Can claim migration balances back within 14 days of creation",
+      "logo": "https://raw.githubusercontent.com/coixa-labs/pi-assets/main/logo/pi-core-team.png"
+    },
+    {
       "name": "Pi wallet activation",
       "address": "GAMT3GAWJ6G7X7OWPOP35A63ME47HJDUI6SMHTTHBD72HHCIBHLCPRS2",
       "role": "Funds new Pi wallets with the 0.98 π minimum balance",
-      "logo": "https://raw.githubusercontent.com/coixa-labs/pi-assets/main/logo/pi-core-team.png"
-    },
-    {
-      "name": "Pi Core Team treasury",
-      "address": "GBQQRIQKS7XLMWTTRM2EPMTRLPUGQJDLEKCGNDIFGTBZG4GL5CHHJI25",
-      "role": "Funds the wallet activation and migration lockup accounts",
-      "logo": "https://raw.githubusercontent.com/coixa-labs/pi-assets/main/logo/pi-core-team.png"
-    },
-    {
-      "name": "Pi Core Team distribution",
-      "address": "GCDIVYVE53TKHVP37J7N7YU4ZA52YQE36FWZ3W2TMSZXZJJ6BDXSSQRF",
-      "role": "Received 80 billion π from the genesis account and funded the treasury",
-      "logo": "https://raw.githubusercontent.com/coixa-labs/pi-assets/main/logo/pi-core-team.png"
-    },
-    {
-      "name": "Pi genesis account",
-      "address": "GDL35MYH4XX2KH4T5AILQQC2FN4NIOQF2QNKXKX74R2B2XHWWWQ4SFU4",
-      "role": "First account on Pi Mainnet",
       "logo": "https://raw.githubusercontent.com/coixa-labs/pi-assets/main/logo/pi-core-team.png"
     }
   ]
